@@ -18,6 +18,9 @@
 # Fix Ghostty integration for SSH and likely many other components
 term = xterm-256color
 
+# bruh
+clipboard-paste-protection = false
+
 # Reset fonts
 font-family = ""
 
