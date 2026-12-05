@@ -57,7 +57,9 @@ function _set_tab_title_preexec() {
         return
     fi
 
-    print -Pn $'\e]1;'"${1%% *}"$'\a'
+    local cmd="${1%% *}"
+    cmd="${cmd//[[:cntrl:]!]/}"
+    printf '\e]1;%s\a' "$cmd" >&2
 }
 
 function _set_tab_title_precmd() {
