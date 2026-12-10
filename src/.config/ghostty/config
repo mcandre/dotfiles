@@ -63,3 +63,6 @@ palette = 15=#e4e4e4
 bold-color = bright
 
 macos-option-as-alt = true
+
+# https://github.com/ghostty-org/ghostty/discussions/11324
+mouse-hide-while-typing = true
