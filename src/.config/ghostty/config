@@ -34,6 +34,8 @@ adjust-cell-height = +5%
 window-padding-x = 8
 window-padding-y = 8
 window-save-state = always
+keybind = home=scroll_to_top
+keybind = end=scroll_to_bottom
 
 background =   #1c1c1c
 foreground =   #6c6c6c
